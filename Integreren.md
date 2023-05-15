@@ -40,4 +40,4 @@ Gelukkig heeft Zenit een tutorial gemaakt over hoe ze haar app heeft gedeployed,
 
 ![image](https://github.com/r20222/connecting-people-my-first-chatroom/assets/101579892/14a15333-5518-4ae5-ba76-6088b7d113a8)
 
-
+Maar helaas is het weer niet gelukt, dus heb alles weer gewist.
