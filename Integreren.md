@@ -18,3 +18,10 @@ Dit is te zien in de link:
 
 
 Hierna heb ik de app verwijderd en nog eens op deploy gedrukt, maar heb toen wel een database gekozen, mongodb, helaas helpt dit niet en krijg ik nog steeds service unavailable te zien.
+
+### 3e keer deployen
+
+Dit keer koos ik de express template om het te deployen, helaas heeft dit ook niet geholpen en krijg ik weer service unavailable:
+
+![image](https://github.com/r20222/connecting-people-my-first-chatroom/assets/101579892/8e092545-071e-4b5c-b7c4-c9e428efa0aa)
+
