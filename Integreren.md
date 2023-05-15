@@ -1,3 +1,18 @@
 ### Adaptable.io
 
 Ik wil deze opdracht resultaat online gaan zetten op adaptable. Daar heb ik een uitnodigingscode voor nodig waar ik mij voor heb aangemeld. Het duurt een lange tijd voordat ik die opgestuur krijg dus ik moet nu nog even wachten.
+
+
+### Service unavailable
+
+Ik heb nu inmiddels de code gekregen om in te loggen op adaptable.io. Dit heb ik gedaan en ik ben gelijk begonnen om mijn repository te laten bouwen.
+Ik moest een deploy template kiezen, hier heb ik node.js app template gekozen.
+Bij build scripts had ik none gekozen, want ik begreep het niet goed en dacht dat het met api te maken had die ik volgens mij niet nodig heb.
+Het bouwen was allemaal succesvol, maar helaas doet de app het niet:
+
+![image](https://github.com/r20222/connecting-people-my-first-chatroom/assets/101579892/4f8ac17b-8913-485c-a1b8-7ad0b21b27bf)
+
+Dit is te zien in de link:
+
+![image](https://github.com/r20222/connecting-people-my-first-chatroom/assets/101579892/8bb3ec2a-d11e-4a77-816a-7ff2c6411c94)
+
