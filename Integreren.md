@@ -32,3 +32,12 @@ Dit keer koos ik de express template om het te deployen, helaas heeft dit ook ni
 Omdat ik er niks van snapte ben ik het gaan proberen te deployen met Railway. Ik heb daar ingelogd met mijn github account en heb daar mijn repository aangeklikt die ik wil deployen. Helaas lukt dit ook weer niet. Ik krijg de volgende error:
 
 ![image](https://github.com/r20222/connecting-people-my-first-chatroom/assets/101579892/66acf6db-dab2-4c6e-84f3-36f2f759bac5)
+
+
+Gelukkig heeft Zenit een tutorial gemaakt over hoe ze haar app heeft gedeployed, ik heb haar instructies opgevolgd waardoor ik een stuk verder kwam:
+
+![image](https://github.com/r20222/connecting-people-my-first-chatroom/assets/101579892/1b701348-dcad-4d9c-b735-9faee873c629)
+
+![image](https://github.com/r20222/connecting-people-my-first-chatroom/assets/101579892/14a15333-5518-4ae5-ba76-6088b7d113a8)
+
+
