@@ -1,4 +1,4 @@
-### Adaptable.io
+## Adaptable.io
 
 Ik wil deze opdracht resultaat online gaan zetten op adaptable. Daar heb ik een uitnodigingscode voor nodig waar ik mij voor heb aangemeld. Het duurt een lange tijd voordat ik die opgestuur krijg dus ik moet nu nog even wachten.
 
@@ -25,3 +25,10 @@ Dit keer koos ik de express template om het te deployen, helaas heeft dit ook ni
 
 ![image](https://github.com/r20222/connecting-people-my-first-chatroom/assets/101579892/8e092545-071e-4b5c-b7c4-c9e428efa0aa)
 
+
+
+## Railway
+
+Omdat ik er niks van snapte ben ik het gaan proberen te deployen met Railway. Ik heb daar ingelogd met mijn github account en heb daar mijn repository aangeklikt die ik wil deployen. Helaas lukt dit ook weer niet. Ik krijg de volgende error:
+
+![image](https://github.com/r20222/connecting-people-my-first-chatroom/assets/101579892/66acf6db-dab2-4c6e-84f3-36f2f759bac5)
