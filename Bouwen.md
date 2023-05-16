@@ -26,3 +26,8 @@ import http from 'http'
 ```
 
 Na deze error kreeg ik allemaal andere error die ik echt niet begreep. En hierdoor kan ik dus deze tutorial niet volgen. Daarom heb ik alles maar weer verwijderd en de code van Justus opnieuw teruggebracht omdat deze wel gewoon werkt op mijn localhost.
+
+
+### Oplossing
+
+Uiteindelijk kwam het dat ik 'service unavailable' kreeg doordat ik ejs gebruikte in de views map. Ik had een html bestand moeten maken en in de public map moeten zetten. Ik ben heel blij dat het probleem is opgelost en dat mijn chatroom nu online te bekijken is.
