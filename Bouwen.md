@@ -24,3 +24,5 @@ const server = http.createServer(app);
 import express from 'express';
 import http from 'http'
 ```
+
+Na deze error kreeg ik allemaal andere error die ik echt niet begreep. En hierdoor kan ik dus deze tutorial niet volgen. Daarom heb ik alles maar weer verwijderd en de code van Justus opnieuw teruggebracht omdat deze wel gewoon werkt op mijn localhost.
