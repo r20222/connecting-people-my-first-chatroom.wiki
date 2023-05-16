@@ -41,3 +41,9 @@ Gelukkig heeft Zenit een tutorial gemaakt over hoe ze haar app heeft gedeployed,
 ![image](https://github.com/r20222/connecting-people-my-first-chatroom/assets/101579892/14a15333-5518-4ae5-ba76-6088b7d113a8)
 
 Maar helaas is het weer niet gelukt, dus heb alles weer gewist.
+
+### Oplossing
+
+Uiteindelijk bleek het probleem te komen omdat ik ejs in de views map had staan, ik moest html gebruiken en in de public map zetten. Nu is het opgelost en staat mijn chatroom op deze link:
+
+* [my-first-chatroom](https://chatroom1.adaptable.app/)
