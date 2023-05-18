@@ -59,3 +59,23 @@ socket.on('message', (message) => {
 
 In deze code heb ik variabelen gemaakt van de naam en bericht input. Daarna als er op send gedrukt word er een functie in wekring gebracht.
 ` event.preventDefault()` Deze code betekend dat niet het standaard gedrag wordt uitgevoerd waarbij de pagina opnieuw wordt herladen. Dus de pagina wordt hierdoor niet opnieuw herladen. Daarna wordt gecontroleerd met een if statement of de input value heeft. Daarna worden aan de variabelen naam en bericht de waarden ervan toegevoegd die zijn ingevult in het form. Met het laatste stukje code koppel je de naam en bericht aan elkaar waardoor het op het scherm te zien is.
+
+
+### Tijd toevoegen aan bericht
+
+Ik wilde graag het tijdstip van verzenden meegeven aan het bericht. Ik vroeg het aan chatgpt.
+Ik heb een nieuwe variabele gemaakt:
+
+`const currentTime = new Date().toLocaleTimeString('nl-NL', { hour: 'numeric', minute: 'numeric' });`
+
+Deze variabele staat voor de huidige tijd. Daarna heb ik de volgende code toegevoegd aan de functie addmessage:
+
+```JS
+function addMessage(message) {
+  messages.appendChild(Object.assign(document.createElement('li'), { textContent: message }))
+  messages.appendChild(Object.assign(document.createElement('span'), { textContent: currentTime }));
+  messages.scrollTop = messages.scrollHeight
+}
+```
+
+In deze code is te zien dat er een span element wordt aangemaakt waar de huidige tijd wordt meegegeven. Het lukt nu om de huidige tijd erbij te vermelden, maar helaas blijft de tijd hetzelfde aan het eerst verstuurde bericht. Dus dat moet ik nog even gaan oplossen.
