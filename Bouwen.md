@@ -79,3 +79,14 @@ function addMessage(message) {
 ```
 
 In deze code is te zien dat er een span element wordt aangemaakt waar de huidige tijd wordt meegegeven. Het lukt nu om de huidige tijd erbij te vermelden, maar helaas blijft de tijd hetzelfde aan het eerst verstuurde bericht. Dus dat moet ik nog even gaan oplossen.
+
+Dat de tijd hetzelfde blijft komt doordat de variabele tijd maar 1x wordt opgehaalt, namelijk wanneer de pagina wordt geladen. Daarom is het belangrijk om de variabele die de tijd ophaalt binnen de functie addmessage te zetten:
+
+```JS
+function addMessage(message) {
+  const currentTime = new Date().toLocaleTimeString('nl-NL', { hour: 'numeric', minute: 'numeric' });
+  messages.appendChild(Object.assign(document.createElement('li'), { textContent: message }))
+  messages.appendChild(Object.assign(document.createElement('span'), { textContent: currentTime }));
+  messages.scrollTop = messages.scrollHeight
+}
+```
