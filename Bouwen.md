@@ -28,6 +28,34 @@ import http from 'http'
 Na deze error kreeg ik allemaal andere error die ik echt niet begreep. En hierdoor kan ik dus deze tutorial niet volgen. Daarom heb ik alles maar weer verwijderd en de code van Justus opnieuw teruggebracht omdat deze wel gewoon werkt op mijn localhost.
 
 
-### Oplossing
+### Oplossing service unavailable
 
 Uiteindelijk kwam het dat ik 'service unavailable' kreeg doordat ik ejs gebruikte in de views map. Ik had een html bestand moeten maken en in de public map moeten zetten. Ik ben heel blij dat het probleem is opgelost en dat mijn chatroom nu online te bekijken is.
+
+### Naam weergeven in chat
+
+Het leek mij leuk om te maken in de chat dat je ook een naam kan opgeven en dat die te zien gaat zijn bij het chatbericht.
+Om dit te maken heb ik de volgende code geschreven:
+
+```JS
+let naam = document.querySelector('#naam')
+let bericht = document.querySelector('#bericht')
+
+form.addEventListener('submit', (event) => {
+  event.preventDefault()
+  if (input.value) {
+    socket.emit('message', {
+    naam: naam.value,
+    bericht: bericht.value
+  }),
+    input.value = ''
+  }
+})
+
+socket.on('message', (message) => {
+  addMessage(`${message.naam}: ${message.bericht}`)
+})
+```
+
+In deze code heb ik variabelen gemaakt van de naam en bericht input. Daarna als er op send gedrukt word er een functie in wekring gebracht.
+` event.preventDefault()` Deze code betekend dat niet het standaard gedrag wordt uitgevoerd waarbij de pagina opnieuw wordt herladen. Dus de pagina wordt hierdoor niet opnieuw herladen. Daarna wordt gecontroleerd met een if statement of de input value heeft. Daarna worden aan de variabelen naam en bericht de waarden ervan toegevoegd die zijn ingevult in het form. Met het laatste stukje code koppel je de naam en bericht aan elkaar waardoor het op het scherm te zien is.
