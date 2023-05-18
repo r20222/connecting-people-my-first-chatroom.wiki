@@ -90,3 +90,39 @@ function addMessage(message) {
   messages.scrollTop = messages.scrollHeight
 }
 ```
+
+### Aantal connecties weergeven
+
+Het leek mij leuk om het aantal connecties weer te geven. Met behulp van chatgpt is dit mij gelukt.
+Ik heb eerst de volgende code meegegeven in de html:
+
+```HTML
+<p id="connection-count">Personen online: 0</p>
+```
+Daarna heb ik in de index.js de volgende code meegegeven:
+
+```JS
+ioServer.on('connection', (client) => {
+  // Tel er 1 connectie bij op
+  connections++
+ 
+  // Log de connectie naar console
+  console.log(`user ${client.id} connected, total connections ${connections}`)
+
+    // Stuur het aantal connecties naar alle clients
+    ioServer.emit('connectionCount', connections);
+```
+
+Daarna heb ik de volgende code in de script.js gezet:
+
+```JS
+// Met het onderstaande word het aantal connecties bijgewerkt
+socket.on('connectionCount', (count) => {
+  const connectionCountElement = document.querySelector('#connection-count')
+  if (connectionCountElement) {
+    connectionCountElement.textContent = `Personen online: ${count}`
+  }
+})
+```
+
+Hiermee zie je gelijk als er iemand online komt.
