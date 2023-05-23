@@ -145,3 +145,22 @@ socket.on('message', (message) => {
 ```
 
 setTimeout heb ik geleerd van de chatgpt. Dankzij deze code word na 1 seconde (1000 miliseconde) de animatie weer verwijderd in de CSS code. Elke keer als er een bericht word verstuurd word ook weer de class van de animatie toegevoegd en wordt de animatie uitgevoerd.
+
+Door de code voor de animatie toe te voegen aan de socket.on van de connectioncount wordt de animatie uitgevoerd elke keer wanneer iemand connect of disconnect van de chatroom. Bekijk de volgende code:
+
+```JS
+// Met het onderstaande word het aantal connecties bijgewerkt
+socket.on('connectionCount', (count) => {
+  const connectionCountElement = document.querySelector('#connection-count')
+  if (connectionCountElement) {
+    connectionCountElement.textContent = `Personen online: ${count}`
+  }
+
+  logo.classList.add('animatie')
+
+  // Verwijder de 'animatie' klasse na een korte vertraging
+  setTimeout(() => {
+    logo.classList.remove('animatie');
+  }, 1000); // Verander de vertraging (in milliseconden) naar jouw wens
+})
+```
