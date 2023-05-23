@@ -126,3 +126,22 @@ socket.on('connectionCount', (count) => {
 ```
 
 Hiermee zie je gelijk als er iemand online komt.
+
+### realtime animatie
+
+Ik wil een kleine animatie laten afspelen als iemand de chatroom binnenkomt. Tot nu toe is het mij gelukt om een animatie te laten afspelen als er een bericht wordt verstuurd. dit het ik gemaakt door een animatie aan CSS toe te voegen en de volgende code in de script.js toe te voegen:
+
+```JS
+const logo = document.querySelector('.logo')
+socket.on('message', (message) => { 
+  addMessage(`${message.naam}: ${message.bericht}`)
+  logo.classList.add('animatie')
+
+  // Verwijder de 'animatie' klasse na een korte vertraging
+  setTimeout(() => {
+    logo.classList.remove('animatie');
+  }, 1000); // Verander de vertraging (in milliseconden) naar jouw wens
+})
+```
+
+setTimeout heb ik geleerd van de chatgpt. Dankzij deze code word na 1 seconde (1000 miliseconde) de animatie weer verwijderd in de CSS code. Elke keer als er een bericht word verstuurd word ook weer de class van de animatie toegevoegd en wordt de animatie uitgevoerd.
